@@ -170,14 +170,14 @@ binds {
     // reload all configs
     Super+Shift+R { spawn "fish" "-c" "merge-configs"; }
 
-    XF86AudioRaiseVolume         allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "vol" "5%+"; }
-    XF86AudioLowerVolume         allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "vol" "5%-"; }
+    XF86AudioRaiseVolume         allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "vol" "4%+"; }
+    XF86AudioLowerVolume         allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "vol" "4%-"; }
     Shift+XF86AudioRaiseVolume   allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "vol" "1%+"; }
     Shift+XF86AudioLowerVolume   allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "vol" "1%-"; }
     XF86AudioMute                allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "vol" "toggle"; }
     XF86AudioMicMute             allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "vol" "toggle"; }
-    XF86MonBrightnessUp          allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "light" "5%+"; }
-    XF86MonBrightnessDown        allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "light" "5%-"; }
+    XF86MonBrightnessUp          allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "light" "4%+"; }
+    XF86MonBrightnessDown        allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "light" "4%-"; }
     Shift+XF86MonBrightnessUp    allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "light" "1%+"; }
     Shift+XF86MonBrightnessDown  allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "light" "1%-"; }
 

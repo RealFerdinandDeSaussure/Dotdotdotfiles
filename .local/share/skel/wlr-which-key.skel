@@ -35,31 +35,40 @@ menu:
       - key: "space"
         desc: "󰐎 "
         cmd: "rmpc togglepause"
+        keep_open: true
       - key: "l"
         desc: "󰒭 "
         cmd: "rmpc next"
+        keep_open: true
       - key: "h"
         desc: "󰒮 "
         cmd: "rmpc prev"
+        keep_open: true
       - key: "r"
         desc: " "
         cmd: "rmpc random"
-        # volume control
+        keep_open: true
+      # volume control
       - key: "plus"
         desc: "󰝝  5%"
         cmd: "wpctl set-volume %DEFAULT_SINK% volume 5%+"
+        keep_open: true
       - key: "minus"
         desc: "󰝞  5%"
         cmd: "wpctl set-volume %DEFAULT_SINK% volume 5%-"
+        keep_open: true
       - key: "Alt+plus"
         desc: "󰝝  1%"
         cmd: "wpctl set-volume %DEFAULT_SINK% volume 1%+"
+        keep_open: true
       - key: "Alt+minus"
         desc: "󰝞  1%"
         cmd: "wpctl set-volume %DEFAULT_SINK% volume 1%-"
+        keep_open: true
       - key: "0"
         desc: "  max"
         cmd: "wpctl set-volume %DEFAULT_SINK% volume 1"
+        keep_open: true
 
   - key: "b"
     desc: "bar widgets"
