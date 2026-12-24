@@ -60,5 +60,6 @@ abbr -a -g wlp wl-paste
 abbr -a -g wh wormhole
 abbr -a -g whr wormhole receive
 abbr -a -g whs wormhole send
+abbr -a -g whst wormhole send --text
 abbr -a -g ytd yt-dlp
 abbr -a -g z zathura
