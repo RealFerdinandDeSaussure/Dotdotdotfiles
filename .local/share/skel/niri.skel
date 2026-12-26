@@ -282,8 +282,8 @@ binds {
     Super+V { switch-preset-window-height; }
     Super+Ctrl+J { reset-window-height; }
     Super+Ctrl+L { maximize-column; }
-    Super+F { maximize-window-to-edges; }
-    Super+Shift+F { fullscreen-window; }
+    Super+Shift+F { maximize-window-to-edges; }
+    Super+F { fullscreen-window; }
 
     Super+C { center-column; }
     Super+Shift+C { center-visible-columns; }
