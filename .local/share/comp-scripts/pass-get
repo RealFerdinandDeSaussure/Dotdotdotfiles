@@ -96,8 +96,8 @@ function loop_candidates -a prop
     # loop through candidates and find one that matches $prop
     set candidates
     for password in $argv[2..]
-        set barepass (command basename -s .gpg $password)
-        if string match -qie "$barepass" $prop
+        set barepass (path basename -E $password | string replace -a "_" " ")
+        if string match -rqie "\b$barepass\b" $prop
             set -a candidates $password
             continue
         end
@@ -105,7 +105,7 @@ function loop_candidates -a prop
         set subs (string split "$PASS_SUBNAME_SPLIT_CHAR" "$barepass")
         if [ ! "$subs" = "$barepass" ]
             for sub in $subs
-                if not contains $password $candidates && string match -qie "$sub" $prop
+                if not contains $password $candidates && string match -rqie "\b$sub\b" $prop
                     set -a candidates $password
                     continue
                 end
@@ -236,8 +236,6 @@ else
     set win_name "$(string match -r '"[^"]+"$' "$name_line")"
     set win_class "$(string match -r '"[^"]+"$' "$class_line")"
 end
-set win_name (string replace -a ' ' '_' "$win_name")
-set win_class (string replace -a ' ' '_' "$win_class")
 
 if not status is-interactive
     main
