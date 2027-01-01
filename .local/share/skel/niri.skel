@@ -161,6 +161,7 @@ binds {
     // "Mod" is a special modifier equal to Super when running on a TTY, and to Alt
     // when running as a winit window.
 
+    Super { release { toggle-overview; }; }
     Super+Return { spawn "{{{$HOME}}}/.config/niri/scripts/open-terminal"; }
     Super+R { spawn-sh "tofi-drun | xargs niri msg action spawn -- "; }
 
@@ -181,7 +182,6 @@ binds {
     Shift+XF86MonBrightnessUp    allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "light" "1%+"; }
     Shift+XF86MonBrightnessDown  allow-when-locked=true { spawn "~/.local/share/comp-scripts/notify-pp" "light" "1%-"; }
 
-    Super+O repeat=false { toggle-overview; }
 
     Super+Q { close-window; }
 
