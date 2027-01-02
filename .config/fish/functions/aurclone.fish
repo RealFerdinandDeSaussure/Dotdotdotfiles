@@ -4,7 +4,7 @@ function aurclone -d "Git-clone a package from the AUR"
     argparse -n aurclone 'd/directory=' 'h/help' -- $argv
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

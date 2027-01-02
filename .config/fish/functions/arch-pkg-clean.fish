@@ -8,7 +8,7 @@ function arch-pkg-clean -d "Remove all but the most recent packages from the Arc
     argparse -n arch-pkg-clean 'd/directory=*' i/interactive 'k/keep=!_validate_int --min 1' 'o/orphans=!_validate_int --min 0 --max 3' 'v/verbose' 'h/help' -- $argv
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

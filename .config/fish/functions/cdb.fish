@@ -5,7 +5,7 @@ function cdb -d "Browse through directory bookmarks"
     argparse -n cdb 'a/add' 'd/delete' 'h/help' -- $argv
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

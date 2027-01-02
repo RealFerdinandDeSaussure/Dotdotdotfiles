@@ -4,7 +4,7 @@ function aurinfo -a pkg -d "Query the AUR for a given package"
     argparse -n aurinfo 'j/json' 'h/help' -- $argv
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

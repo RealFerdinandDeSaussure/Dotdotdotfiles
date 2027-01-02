@@ -5,7 +5,7 @@ function pyproj -d "Activate python virtual environment for current project"
     argparse -n pyproj c/create d/delete 'h/help' -- $argv || return 1
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

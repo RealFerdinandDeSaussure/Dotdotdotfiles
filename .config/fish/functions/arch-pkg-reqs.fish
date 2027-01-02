@@ -7,7 +7,7 @@ function arch-pkg-reqs -d "Process $HOME/.config/.packages in various ways"
     argparse -n arch-pkg-reqs 'b/backquery' 'i/install' 'q/query' 'h/help' -- "$argv"
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

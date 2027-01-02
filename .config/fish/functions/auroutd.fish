@@ -6,7 +6,7 @@ function auroutd -d "List outdated AUR packages"
     argparse -n auroutd 'g/no-git' 'v/verbose' 'q/quiet' 'h/help' -- $argv
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

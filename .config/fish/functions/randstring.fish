@@ -5,7 +5,7 @@ function randstring -d 'Generate a random string'
     argparse -n randstring 'c/charset=' 'l/length=!_validate_int' 'h/help' -- $argv || return 1
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

@@ -5,7 +5,7 @@ function colortest -d "Print an overview of all base16 colors set in the environ
     argparse -n colortest 's/start=!_validate_int --min 0 --max 15' 't/to=!_validate_int --min 0 --max 15' 'h/help' -- $argv || return 1
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
     

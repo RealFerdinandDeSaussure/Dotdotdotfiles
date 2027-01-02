@@ -9,7 +9,7 @@ function frename -d "Rename files in bulk using replacement patterns"
     argparse -n frename 'a/all' 'i/ignore-case' 'I/non-interactive' 'n/dry-run' 'r/regex' 'v/verbose' 'h/help' -- $argv
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

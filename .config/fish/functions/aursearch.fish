@@ -6,7 +6,7 @@ function aursearch -d "Search the AUR for packages"
     argparse -n aursearch b/browser s/sort-by-votes q/quiet 'h/help' -- $argv
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

@@ -6,7 +6,7 @@ function hex2rgb -d "Convert hex color descriptions to their RGB equivalents"
     argparse -n hex2rgb -x 'r,g,b' 'r' 'g' 'b' 'h/help' -- $argv || return 1
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

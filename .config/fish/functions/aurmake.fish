@@ -1,4 +1,12 @@
-function aurmake -w cower -d 'Build an AUR package'
+function aurmake -d 'Build an AUR package'
+    # -/--: all option flags are passed to makepkg for building the package
+    argparse -n aurmake 'h/help' -- $argv
+
+    if set -fq _flag_help
+        __fish_funchelp (status function)
+        return
+    end
+
     set -f makepkg_args
     set -f pkg
     for a in $argv
@@ -60,7 +68,7 @@ function aurmake -w cower -d 'Build an AUR package'
     makepkg $makepkg_args -sr || return 1
     sudo pacman -U $install_target || return 1
 
-    # only remove $build_dir if build was succesful, otherwise we might be able
+    # only remove $build_dir if build was successful, otherwise we might be able
     # to still use the contents of the directory
     cd $orig_dir
     rm -rf $build_dir || return 1

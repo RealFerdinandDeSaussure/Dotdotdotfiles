@@ -1,4 +1,4 @@
-function funchelp --description "Print available flags for a fish function"
+function __fish_funchelp --description "Print available flags for a fish function"
     set -f func $argv
     functions $func >/dev/null || return 1
     set -f description (functions -Dv $func | tail -n1)

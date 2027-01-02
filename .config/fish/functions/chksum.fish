@@ -4,7 +4,7 @@ function chksum -d "Check a file against a hash provided on the command line"
     argparse -n 'chksum' 'h/hash=' 'h/help' -- $argv || return
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

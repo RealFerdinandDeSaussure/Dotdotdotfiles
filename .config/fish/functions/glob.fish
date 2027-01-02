@@ -6,7 +6,7 @@ function glob -d "Filter files and filepaths"
     argparse -n glob -x 'b,c,d,f,g,G,L,O,p,r,s,S,t,u,w,x' 'n/hidden' 'X/except=+' 'b/block' 'c/character' 'd/directory' 'g/group' 'G/Group' 'f/file' 'L/Link' 'O/Owned' 'p/pipe' 'r/readable' 's/size' 'S/Socket' 't/terminal' 'u/user' 'w/writable' 'x/xecutable' 'h/help' -- $argv || return 1
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

@@ -5,7 +5,7 @@ function passgen -d "Generate a password and insert it into the password store"
     argparse -n passgen -x 'diceware,randstring' 'd/diceware' 'r/randstring' 'h/help' -- $argv
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 

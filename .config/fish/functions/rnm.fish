@@ -4,7 +4,7 @@ function rnm -d "Rename files in bulk using $EDITOR"
     argparse 'n/dry-run' 'h/help' -- $argv
 
     if set -fq _flag_help
-        funchelp (status function)
+        __fish_funchelp (status function)
         return
     end
 
